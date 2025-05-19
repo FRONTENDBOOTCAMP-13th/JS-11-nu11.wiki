@@ -14,7 +14,7 @@
 - [📌 25 05 09 금요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-09-%EA%B8%88%EC%9A%94%EC%9D%BC)
 
 
-## 🔧 사용 기술 및 협업 툴
+## 사용 기술 및 협업 툴
 
 | 분류 | tool |
 |:---:|:---:|
