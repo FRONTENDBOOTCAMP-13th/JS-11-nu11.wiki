@@ -1,4 +1,4 @@
-# [컨벤션 가이드](https://www.notion.so/nu11-1f8a413e49418007906efd715420cab5)
+# [컨벤션 가이드](https://ginger-maiasaura-38e.notion.site/nu11-1f8a413e49418007906efd715420cab5)
 
 # 데일리 스크럼
 
