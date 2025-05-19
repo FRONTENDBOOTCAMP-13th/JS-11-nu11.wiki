@@ -1,9 +1,33 @@
 멋쟁이 사자처럼 FrontEnd BootCamp 13기 JS 프로젝트 11조 - nu11 위키에 오신것을 환영합니다 😎
- 
+<br />
 
 
 
+<div>
+<img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/intro.png?raw=true" alt="연습" width="650" />
+</div>
 
+#### 🗓️ 프로젝트 기간 : 2025.05.09 ~ 05.22
+#### 🗣️ 발표 : 05.23 
+<br />
+
+## 🔧 사용 기술 및 협업 툴
+
+| 분류 | tool |
+|:---:|:---:|
+| 언어 | HTML Tailwind CSS TypeScript |
+| 협업 | Discord , Notion , Github |
+| 디자인 | 🔗 [Figma](https://www.figma.com/design/TwbnMPeDvishJcYve3EMsW/%EB%B0%94%EB%8B%90%EB%9D%BCJS-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f) |
+<br />
+
+## 구성원
+| **김용오** <br /> **팀원** | **박상희** <br /> **팀원**  | **정원식** <br /> **팀원**  | **황수곤** <br /> **스크럼마스터** |
+|:---:|:---:|:---:|:---:|
+|🔗 [GitHub](https://github.com/Dragon-Five)|🔗 [GitHub](https://github.com/2sign)|🔗 [GitHub](https://github.com/jwe0516)|🔗 [GitHub](https://github.com/sugonhwang)
+<br />
+
+
+## 데일리 스크럼
 
 ### 📅 2025.05 
 
@@ -14,8 +38,7 @@
 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
 | 25 | 26 | 27 | 28 | 29 | 30 | 31 |
-#### 프로젝트 기간 : 2025.05.09 ~ 05.22
-#### 발표 : 05.23 
+
 
 <details> 
 <summary>데일리 스크럼 템플릿 </summary>
