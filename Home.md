@@ -1,4 +1,4 @@
-멋쟁이 사자처럼 FrontEnd BootCamp 13기 JS 프로젝트 11조 - nu11 위키에 오신것을 환영합니다 😎
+## 멋쟁이 사자처럼 FrontEnd BootCamp 13기 JS 프로젝트 11조 - nu11 위키에 오신것을 환영합니다 😎
 <br />
 
 
@@ -7,8 +7,8 @@
 <img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/intro.png?raw=true" alt="연습" width="650" />
 </div>
 
-#### 🗓️ 프로젝트 기간 : 2025.05.09 ~ 05.22
-#### 🗣️ 발표 : 05.23 
+### 🗓️ 프로젝트 기간 : 2025.05.09 ~ 05.22 <br />
+### 🗣️ 발표 : 05.23 
 <br />
 
 ## 🔧 사용 기술 및 협업 툴
