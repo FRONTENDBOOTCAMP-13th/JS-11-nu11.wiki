@@ -3,7 +3,6 @@
 
 # [컨벤션 가이드](https://ginger-maiasaura-38e.notion.site/nu11-1f8a413e49418007906efd715420cab5)
 
-# [구현 기능](https://ginger-maiasaura-38e.notion.site/1f8a413e4941806ca627e5cbe7bd4c99)
 
 # 데일리 스크럼
 
