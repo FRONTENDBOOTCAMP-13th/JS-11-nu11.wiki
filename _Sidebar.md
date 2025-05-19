@@ -7,10 +7,15 @@
 
 # 데일리 스크럼
 
-- [📌 25 05 09 금요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-09-%EA%B8%88%EC%9A%94%EC%9D%BC)
-- [📌 25 05 12 월요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-12-%EC%9B%94%EC%9A%94%EC%9D%BC)
-- [📌 25 05 13 화요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-13-%ED%99%94%EC%9A%94%EC%9D%BC)
-- [📌 25 05 14 수요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-14-%EC%88%98%EC%9A%94%EC%9D%BC)
-- [📌 25 05 15 목요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-15-%EB%AA%A9%EC%9A%94%EC%9D%BC)
 - [📌 25 05 19 월요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-19-%EC%9B%94%EC%9A%94%EC%9D%BC)
+- [📌 25 05 15 목요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-15-%EB%AA%A9%EC%9A%94%EC%9D%BC)
+- [📌 25 05 14 수요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-14-%EC%88%98%EC%9A%94%EC%9D%BC)
+- [📌 25 05 13 화요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-13-%ED%99%94%EC%9A%94%EC%9D%BC)
+- [📌 25 05 12 월요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-12-%EC%9B%94%EC%9A%94%EC%9D%BC)
+- [📌 25 05 09 금요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-09-%EA%B8%88%EC%9A%94%EC%9D%BC)
+
+
+
+
+
 
