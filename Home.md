@@ -1,4 +1,4 @@
-## 멋쟁이 사자처럼 FrontEnd BootCamp 13기 JS 프로젝트 11조 - nu11 위키에 오신것을 환영합니다 😎
+멋쟁이 사자처럼 FrontEnd BootCamp 13기 JS 프로젝트 11조 - nu11 위키에 오신것을 환영합니다 😎
 <br />
 
 
