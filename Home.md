@@ -11,15 +11,6 @@
 ### 🗣️ 발표 : 05.23 
 <br />
 
-## 🔧 사용 기술 및 협업 툴
-
-| 분류 | tool |
-|:---:|:---:|
-| 언어 | HTML Tailwind CSS TypeScript |
-| 협업 | Discord , Notion , Github |
-| 디자인 | 🔗 [Figma](https://www.figma.com/design/TwbnMPeDvishJcYve3EMsW/%EB%B0%94%EB%8B%90%EB%9D%BCJS-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f) |
-<br />
-
 ## 구성원
 | **김용오** <br /> **팀원** | **박상희** <br /> **팀원**  | **정원식** <br /> **팀원**  | **황수곤** <br /> **스크럼마스터** |
 |:---:|:---:|:---:|:---:|
