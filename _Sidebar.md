@@ -14,6 +14,16 @@
 - [📌 25 05 09 금요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-09-%EA%B8%88%EC%9A%94%EC%9D%BC)
 
 
+## 🔧 사용 기술 및 협업 툴
+
+| 분류 | tool |
+|:---:|:---:|
+| 언어 | HTML Tailwind CSS TypeScript |
+| 협업 | Discord , Notion , Github |
+| 디자인 | 🔗 [Figma](https://www.figma.com/design/TwbnMPeDvishJcYve3EMsW/%EB%B0%94%EB%8B%90%EB%9D%BCJS-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f) |
+<br />
+
+
 
 
 
