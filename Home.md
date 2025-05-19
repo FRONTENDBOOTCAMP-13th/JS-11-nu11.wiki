@@ -4,7 +4,7 @@
 
 
 <div>
-<img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/intro.png?raw=true" alt="연습" width="650" />
+<img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/intro.svg" alt="연습" width="650" />
 </div>
 
 ### 🗓️ 프로젝트 기간 : 2025.05.09 ~ 05.22 <br />
