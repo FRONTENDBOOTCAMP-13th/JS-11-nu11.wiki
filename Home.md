@@ -12,8 +12,9 @@
 <br />
 
 ## 구성원
-| **김용오** <br /> **팀원** | **박상희** <br /> **팀원**  | **정원식** <br /> **팀원**  | **황수곤** <br /> **스크럼마스터** |
+| ![김용오](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/intro.svg)| ![박상희](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/intro.svg) | ![정원식](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/intro.svg) | ![황수곤](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/intro.svg) |
 |:---:|:---:|:---:|:---:|
+| **김용오** <br /> **팀원** | **박상희** <br /> **팀원**  | **정원식** <br /> **팀원**  | **황수곤** <br /> **스크럼마스터** |
 |🔗 [GitHub](https://github.com/Dragon-Five)|🔗 [GitHub](https://github.com/2sign)|🔗 [GitHub](https://github.com/jwe0516)|🔗 [GitHub](https://github.com/sugonhwang)
 <br />
 
