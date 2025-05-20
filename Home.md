@@ -3,6 +3,8 @@
 
 팀 규칙
 
+
+
 <div>
 <img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/intro.svg" alt="연습" width="650" />
 </div>
@@ -15,7 +17,7 @@
 | ![김용오](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/intro.svg) | ![박상희](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/main_gosu.svg) | ![정원식](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/main_hasu.svg) | ![황수곤](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/src/assets/images/main_joongsu.svg) |
 |:---:|:---:|:---:|:---:|
 | **김용오** <br /> **피그마 관리** | **박상희** <br /> **테크 리드 , 디자인**  | **정원식** <br /> **기록 담당자**  | **황수곤** <br /> **프로젝트 리더** |
-|🔗 [GitHub](https://github.com/Dragon-Five)|🔗 [GitHub](https://github.com/2sign)|🔗 [GitHub](https://github.com/jwe0516)|🔗 [GitHub](https://github.com/sugonhwang)|
+|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/Dragon-Five)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/2sign)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/jwe0516)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/sugonhwang)|
 | INFP | INTP | INFJ | ENTP|
 | 청소하기 | 메인, 밥먹기, 잠자기 | 운동하기 | 공부하기 |  
 <br />
@@ -77,6 +79,42 @@
 - 전달 내용 2입니다. 
 ```
 
+</details>
+
+## 📁 프로젝트 폴더 구조 
+<details>
+<summary>열기</summary>
+
+```
+📦 project-root  
+├─ 📂 src  
+│  ├─ 📂 assets  
+│  │  └─ 📂 images  
+│  ├─ 📜 main.ts  
+│  ├─ 📂 pages  
+│  │  ├─ 📂 cleaning  
+│  │  │  ├─ 📜 cleaning.ts  
+│  │  │  ├─ 📜 index.html  
+│  │  │  └─ 📜 style.css  
+│  │  ├─ 📂 health  
+│  │  │  ├─ 📜 health.ts  
+│  │  │  ├─ 📜 index.html  
+│  │  │  └─ 📜 style.css  
+│  │  ├─ 📂 main  
+│  │  │  ├─ 📜 index.html  
+│  │  │  ├─ 📜 main.js  
+│  │  │  ├─ 📜 main.ts  
+│  │  │  └─ 📜 style.css  
+│  │  └─ 📂 study  
+│  │     ├─ 📜 index.html  
+│  │     ├─ 📜 study.ts  
+│  │     └─ 📜 style.css  
+│  ├─ 📜 style.css  
+│  ├─ 📜 typescript.svg  
+│  └─ 📜 vite-env.d.ts  
+├─ 📜 tsconfig.json  
+└─ 📜 vite.config.js  
+```
 </details>
 
 
