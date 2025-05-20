@@ -3,19 +3,33 @@
 
 # [Git 컨벤션 가이드](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/Git-%EC%BB%A8%EB%B0%B4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
 ```
+```
 🎉 init: 초기 설정
+
 ✨ feat: 새로운 기능 추가
+
 🚧 cont : 진행중인 작업
+
 ♻️ refactor : 코드 리펙토링
+
 🔥 remove : 파일이나 코드 삭제
+
 🚚 rename: 파일명 수정/이동
+
 ⚰️ cleanup : 코드 정리
+
 🎨 style: UI/Style/Img 추가/수정
+
 🐞 fix: 버그 수정
+
 📝 docs: 문서 추가/수정
+
 🔧 conf: 설정파일 추가/수정
+
 🧪 test: 테스트
+
 ✅ merge : 커밋내용 #이슈번호
+```
 ```
 
 # 데일리 스크럼
