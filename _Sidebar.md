@@ -1,7 +1,7 @@
 
 # [개발 가이드](https://ginger-maiasaura-38e.notion.site/1f8a413e49418035b950c4704e1f0ed8?pvs=73)
 
-# [Git 컨벤션 가이드](https://ginger-maiasaura-38e.notion.site/nu11-1f8a413e49418007906efd715420cab5)
+# [Git 컨벤션 가이드](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%EC%BB%A8%EB%B0%B4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 
 # 데일리 스크럼
