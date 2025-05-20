@@ -46,9 +46,9 @@
 
 | 분류 | tool |
 |:---:|:---:|
-| 언어 | HTML Tailwind CSS TypeScript |
-| 협업 | Discord , Notion , Github |
-| 디자인 | 🔗 [Figma](https://www.figma.com/design/TwbnMPeDvishJcYve3EMsW/%EB%B0%94%EB%8B%90%EB%9D%BCJS-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f) |
+| 언어 | ![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff) |
+| 협업 | ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white) |
+| 디자인 | ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white) |
 <br />
 
 
