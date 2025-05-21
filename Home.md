@@ -43,6 +43,9 @@
 ### 🗣️ 발표 : 05.23 
 <br />
 
+### 타임 테이블 
+- 
+
 ## 구성원
 | ![김용오](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg) | ![박상희](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_gosu.svg) | ![정원식](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_hasu.svg) | ![황수곤](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_joongsu.svg) |
 |:---:|:---:|:---:|:---:|
