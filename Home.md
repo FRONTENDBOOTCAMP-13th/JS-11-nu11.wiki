@@ -8,8 +8,8 @@
 ### 🗣️ 발표 : 05.23 
 <br />
 
-### 타임 테이블 
-- 
+### 타임 라인 
+[![1.png](https://i.postimg.cc/N0LWD2hF/1.png)](https://postimg.cc/HJDZsxk1)
 
 <br/> 
 
