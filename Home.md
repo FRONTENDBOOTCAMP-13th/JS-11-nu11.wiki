@@ -1,5 +1,14 @@
 멋쟁이 사자처럼 FrontEnd BootCamp 13기 JS 프로젝트 11조 - nu11 위키에 오신것을 환영합니다 😎
 <br />
+<div>
+<img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg" alt="연습" width="650" />
+</div>
+
+### 🗓️ 프로젝트 기간 : 2025.05.09 ~ 05.22 <br />
+### 🗣️ 발표 : 05.23 
+<br />
+### 타임 테이블 
+- 
 
 
 ## 제작 과정 요약
@@ -13,6 +22,7 @@
 사용자는 공부, 운동, 식사, 청소, 수면 등 다양한 활동을 통해 체력을 관리하고 <br /> 
 경험치를 쌓아 하수 → 중수 → 고수로 성장하는 개발자의 하루를 체험할 수 있습니다.
 
+<br /> 
 
 ## 시스템 다이어그램
 
@@ -32,19 +42,7 @@
       ▼
 다시 행동 선택 반복 ♻️
 ```
-
-
-
-<div>
-<img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg" alt="연습" width="650" />
-</div>
-
-### 🗓️ 프로젝트 기간 : 2025.05.09 ~ 05.22 <br />
-### 🗣️ 발표 : 05.23 
-<br />
-
-### 타임 테이블 
-- 
+<br /> 
 
 ## 구성원
 | ![김용오](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg) | ![박상희](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_gosu.svg) | ![정원식](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_hasu.svg) | ![황수곤](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_joongsu.svg) |
