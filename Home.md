@@ -56,7 +56,6 @@
 | 청소하기 | 메인, 밥먹기, 잠자기 | 운동하기 | 공부하기 |  
 <br />
 
-## 팀 규칙
 - 매일 오전 9시 10분 데일리 스크럼 진행
 - 프로젝트 진행 중 어려운 점 생길 시 즉시 공유
 - 주말에는 필요 시 회의 소집 예정이며, 디스코드 음성 채널로 자유롭게 의견 공유 요청
@@ -126,12 +125,12 @@
 </details>
 <br />
 
-## 사용 기술 및 협업 툴
+## 기술스택 및 협업 도구
 
 | 분류 | tool |
 |:---:|:---:|
-| 언어 | ![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff) |
-| 협업 | ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white) |
+| 기술 스택 | ![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff) |
+| 소통 창구 | ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white) |
 | 디자인 | ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white) |
 
 ### 🎨 [팀 피그마 바로가기](https://www.figma.com/design/TwbnMPeDvishJcYve3EMsW/%EB%B0%94%EB%8B%90%EB%9D%BCJS-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f&t=zAyWHWWrww6Y1xsb-0)
