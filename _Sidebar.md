@@ -1,5 +1,6 @@
 # 데일리 스크럼
 
+- [📌 25 05 21 수요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-21-%EC%88%98%EC%9A%94%EC%9D%BC)
 - [📌 25 05 20 화요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-20-%ED%99%94%EC%9A%94%EC%9D%BC)
 - [📌 25 05 19 월요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-19-%EC%9B%94%EC%9A%94%EC%9D%BC)
 - [📌 25 05 15 목요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-15-%EB%AA%A9%EC%9A%94%EC%9D%BC)
