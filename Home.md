@@ -18,7 +18,7 @@
 <br/>
 <br/>
 
-[![1.png](https://i.postimg.cc/N0LWD2hF/1.png)](https://postimg.cc/HJDZsxk1)
+[![1.png](https://i.postimg.cc/4yPqRydH/1.png)](https://postimg.cc/jnWZzsyR)
 
 
 ## 개발자 키우기 게임 소개
