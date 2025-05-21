@@ -6,7 +6,6 @@
 
 <br />
 
-### 타임 라인 
 [![1.png](https://i.postimg.cc/N0LWD2hF/1.png)](https://postimg.cc/HJDZsxk1)
 
 <br/> 
