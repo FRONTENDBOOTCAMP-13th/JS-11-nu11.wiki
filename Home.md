@@ -34,7 +34,7 @@
 <br/>
 <br/>
 
-[![1.png](https://i.postimg.cc/4yPqRydH/1.png)](https://postimg.cc/jnWZzsyR)
+[![3.png](https://i.postimg.cc/3Rq3VgyL/3.png)](https://postimg.cc/7GgvTJn7)
 
 
 ## 개발자 키우기 게임 소개
