@@ -4,6 +4,20 @@
 <img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg" alt="연습" width="650" />
 </div>
 
+## 팀 구성원 및 팀 규칙
+| ![김용오](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg) | ![박상희](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_gosu.svg) | ![정원식](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_hasu.svg) | ![황수곤](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_joongsu.svg) |
+|:---:|:---:|:---:|:---:|
+| **김용오** <br /> **피그마 관리** | **박상희** <br /> **테크 리드 , 디자인**  | **정원식** <br /> **기록 담당자**  | **황수곤** <br /> **프로젝트 리더** |
+|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/Dragon-Five)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/2sign)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/jwe0516)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/sugonhwang)|
+| INFP | INTP | INFJ | ENTP|
+| 청소하기 | 메인, 밥먹기, 잠자기 | 운동하기 | 공부하기 |  
+<br />
+
+- 매일 오전 9시 10분 데일리 스크럼 진행
+- 프로젝트 진행 중 어려운 점 생길 시 즉시 공유
+- 주말에는 필요 시 회의 소집 예정이며, 디스코드 음성 채널로 자유롭게 의견 공유 요청
+- 문의사항 및 이슈 사항은 수시로 디스코드 텍스트 채널을 통해 공유
+
 ## 프로젝트 개요
 
 - 주제 : 개발자 키우기 게임
@@ -30,20 +44,6 @@
 
 
 
-
-## 팀 구성원 및 팀 규칙
-| ![김용오](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg) | ![박상희](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_gosu.svg) | ![정원식](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_hasu.svg) | ![황수곤](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_joongsu.svg) |
-|:---:|:---:|:---:|:---:|
-| **김용오** <br /> **피그마 관리** | **박상희** <br /> **테크 리드 , 디자인**  | **정원식** <br /> **기록 담당자**  | **황수곤** <br /> **프로젝트 리더** |
-|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/Dragon-Five)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/2sign)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/jwe0516)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/sugonhwang)|
-| INFP | INTP | INFJ | ENTP|
-| 청소하기 | 메인, 밥먹기, 잠자기 | 운동하기 | 공부하기 |  
-<br />
-
-- 매일 오전 9시 10분 데일리 스크럼 진행
-- 프로젝트 진행 중 어려운 점 생길 시 즉시 공유
-- 주말에는 필요 시 회의 소집 예정이며, 디스코드 음성 채널로 자유롭게 의견 공유 요청
-- 문의사항 및 이슈 사항은 수시로 디스코드 텍스트 채널을 통해 공유
 
 <br />
 
