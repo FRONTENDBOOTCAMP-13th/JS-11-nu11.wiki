@@ -1,7 +1,9 @@
-멋쟁이 사자처럼 FrontEnd BootCamp 13기 JS 프로젝트 11조 - nu11 위키에 오신것을 환영합니다 😎
+<div align="center">
+<h1>Welcome to TEAM nu11 :) </h1>
+</div>
 <br />
-<div>
-<img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg" alt="연습" width="650" />
+<div align="center">
+<img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg" alt="연습" width="450" />
 </div>
 
 ## 팀 구성원 및 팀 규칙
@@ -13,10 +15,12 @@
 | 청소하기 | 메인, 밥먹기, 잠자기 | 운동하기 | 공부하기 |  
 <br />
 
-- 매일 오전 9시 10분 데일리 스크럼 진행
-- 프로젝트 진행 중 어려운 점 생길 시 즉시 공유
-- 주말에는 필요 시 회의 소집 예정이며, 디스코드 음성 채널로 자유롭게 의견 공유 요청
-- 문의사항 및 이슈 사항은 수시로 디스코드 텍스트 채널을 통해 공유
+```sh
+📌 매일 오전 9시 10분 데일리 스크럼 진행
+📌 프로젝트 진행 중 어려운 점 생길 시 즉시 공유
+📌 주말에는 필요 시 회의 소집 예정이며, 디스코드 음성 채널로 자유롭게 의견 공유 요청
+📌 문의사항 및 이슈 사항은 수시로 디스코드 텍스트 채널을 통해 공유
+```
 
 <br />
 
@@ -61,8 +65,8 @@
 🏃 운동하기
 ✅ 게임 방식: 스페이스바를 빠르게 누르는 게임
 ✅ 제한 시간: 10초
-✅ 조작 방법 : 스페이스 바를 누르면 캐릭터가 오른쪽으로 움직이고 동시에 게이지가 올라갑니다.
-✅ 성공 조건 : 제한시간 (10초) 안에 게이지를 100% 달성해야합니다.
+✅ 조작 방법: 스페이스 바를 누르면 캐릭터가 오른쪽으로 움직이고 동시에 게이지가 올라갑니다.
+✅ 성공 조건: 제한시간 (10초) 안에 게이지를 100% 달성해야합니다.
 ✅ 보상: 성공 시 경험치 +2
 ```
 </aside>
@@ -72,7 +76,7 @@
 ```sh
 🧹 청소하기
 ✅ 게임 방식: 화면에서 랜덤으로 떨어지는 에너지 음료 클릭하여 제거하는 게임
-✅ 실패시 : 킹받음
+✅ 실패시: 킹받음
 ✅ 보상: 성공 시 쓰레기 이미지 제거
 ```
 </aside>
@@ -103,11 +107,11 @@
 <br />
 
 
-## 데일리 스크럼
+## 📅 데일리 스크럼
 - 데일리 스크럼은 아래 달력 또는 우측 사이드바에서 확인 가능합니다.
 
 
-### 📅 2025.05 
+### 2025.05 
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |----|----|----|----|----|----|----|
@@ -166,11 +170,11 @@
 
 ## 기술스택 및 협업 도구
 
-| 분류 | tool |
-|:---:|:---:|
+| 분류 | Tool |
+|:---:|:---|
 | 언어 | ![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff) |
 | 개발 환경 | ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff) 
-| 소통 창구 | ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white) |
+| 협업 | ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white) |
 | 디자인 | ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white) |
 | 배포 | ![Netlify](https://img.shields.io/badge/Netlify-%23000000.svg?logo=netlify&logoColor=#00C7B7)
 
