@@ -77,6 +77,10 @@
 ```
 </aside>
 
+
+
+<br>
+
 ## 진행 과정 요약
 > 팀원 모두가 하나 이상의 페이지를 직접 기획하였고 논의 및 협업을 통해 개발을 진행했습니다.
 <br/> 일부 기능에 대해선 참고 서적과 인터넷 자료를 활용하여 구현하였고 그 과정을 통해 코드를 이해하고 학습했습니다.
@@ -174,43 +178,6 @@
 ### 🎨 [팀 피그마 바로가기](https://www.figma.com/design/TwbnMPeDvishJcYve3EMsW/%EB%B0%94%EB%8B%90%EB%9D%BCJS-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f&t=zAyWHWWrww6Y1xsb-0)
 
 <br />
-
-
-## 📁 프로젝트 폴더 구조 
-<details>
-<summary>열기</summary>
-
-```
-📦 project-root  
-├─ 📂 src  
-│  ├─ 📂 assets  
-│  │  └─ 📂 images  
-│  ├─ 📜 main.ts  
-│  ├─ 📂 pages  
-│  │  ├─ 📂 cleaning  
-│  │  │  ├─ 📜 cleaning.ts  
-│  │  │  ├─ 📜 index.html  
-│  │  │  └─ 📜 style.css  
-│  │  ├─ 📂 health  
-│  │  │  ├─ 📜 health.ts  
-│  │  │  ├─ 📜 index.html  
-│  │  │  └─ 📜 style.css  
-│  │  ├─ 📂 main  
-│  │  │  ├─ 📜 index.html  
-│  │  │  ├─ 📜 main.js  
-│  │  │  ├─ 📜 main.ts  
-│  │  │  └─ 📜 style.css  
-│  │  └─ 📂 study  
-│  │     ├─ 📜 index.html  
-│  │     ├─ 📜 study.ts  
-│  │     └─ 📜 style.css  
-│  ├─ 📜 style.css  
-│  ├─ 📜 typescript.svg  
-│  └─ 📜 vite-env.d.ts  
-├─ 📜 tsconfig.json  
-└─ 📜 vite.config.js  
-```
-</details>
 
 
 
