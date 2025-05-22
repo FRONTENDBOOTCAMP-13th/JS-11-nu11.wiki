@@ -6,15 +6,13 @@
 <img src="https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg" alt="연습" width="450" />
 </div>
 
-## 팀 구성원 및 팀 규칙
+## 👩‍👩‍👧‍👦 팀 구성원 및 팀 규칙
 | ![김용오](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg) | ![박상희](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_gosu.svg) | ![정원식](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_hasu.svg) | ![황수곤](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_joongsu.svg) |
 |:---:|:---:|:---:|:---:|
 | **김용오** <br /> **피그마 관리** | **박상희** <br /> **테크 리드 , 디자인**  | **정원식** <br /> **기록 담당자**  | **황수곤** <br /> **프로젝트 리더** |
 |[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/Dragon-Five)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/2sign)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/jwe0516)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/sugonhwang)|
 | INFP | INTP | INFJ | ENTP|
 | 청소하기 | 메인, 밥먹기, 잠자기 | 운동하기 | 공부하기 |  
-<br />
-
 ```sh
 📌 매일 오전 9시 10분 데일리 스크럼 진행
 📌 프로젝트 진행 중 어려운 점 생길 시 즉시 공유
@@ -24,14 +22,14 @@
 
 <br />
 
-## 프로젝트 개요
+## ✔️ 프로젝트 개요
 
 - 주제 : 개발자 키우기 게임
 - 목적 : JavaScript 수업에서 배운 내용을 실습하고 응용해보기 위해 본 게임을 개발하였습니다.
 - 프로젝트 기간 : 2025.05.09 ~ 05.22 
 <br />
 
-## 개발자 키우기 게임 소개
+## 🎮 개발자 키우기 게임 소개
 
 ```sh
 🍽 밥먹기: 레벨에 따라 음식이 하나씩 추가되고 음식의 체력 회복량이 증가합니다.
@@ -85,7 +83,7 @@
 
 <br>
 
-## 진행 과정 요약
+## 📝 진행 과정 요약
 > 팀원 모두가 하나 이상의 페이지를 직접 기획하였고 논의 및 협업을 통해 개발을 진행했습니다.
 <br/> 일부 기능에 대해선 참고 서적과 인터넷 자료를 활용하여 구현하였고 그 과정을 통해 코드를 이해하고 학습했습니다.
 <br/> "개발자 키우기" 게임의 성장 시스템은 다마고치와 거지 키우기 게임의 메커니즘을 참고하여 설계하였습니다.
@@ -168,7 +166,7 @@
 </details>
 <br />
 
-## 기술스택 및 협업 도구
+## 🗄️ 기술스택 및 협업 도구
 
 | 분류 | Tool |
 |:---:|:---|
