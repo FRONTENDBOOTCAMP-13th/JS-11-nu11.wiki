@@ -12,11 +12,11 @@
 - [📌 25 05 12 월요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-12-%EC%9B%94%EC%9A%94%EC%9D%BC)
 - [📌 25 05 09 금요일](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/%F0%9F%93%8C-25-05-09-%EA%B8%88%EC%9A%94%EC%9D%BC)
 
-# [기능 정의서](https://ginger-maiasaura-38e.notion.site/1fba413e494180109767e80e18cb4afc)
+# 📄 [기능 정의서](https://ginger-maiasaura-38e.notion.site/1fba413e494180109767e80e18cb4afc)
 
-# [개발 가이드](https://ginger-maiasaura-38e.notion.site/1f8a413e49418035b950c4704e1f0ed8?pvs=73)
+# 🧑🏻‍💻 [개발 가이드](https://ginger-maiasaura-38e.notion.site/1f8a413e49418035b950c4704e1f0ed8?pvs=73)
 
-# [Git 컨벤션 가이드](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/Git-%EC%BB%A8%EB%B0%B4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
+# 📚 [Git 컨벤션 가이드](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/wiki/Git-%EC%BB%A8%EB%B0%B4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ```
 🎉 init: 초기 설정
