@@ -7,7 +7,7 @@
 </div>
 
 ## 👩‍👩‍👧‍👦 팀 구성원 및 팀 규칙
-| ![김용오](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg) | ![박상희](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_gosu.svg) | ![정원식](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_hasu.svg) | ![황수곤](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_joongsu.svg) |
+| ![김용오](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/intro.svg) | ![박상희(PL)](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_gosu.svg) | ![정원식](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_hasu.svg) | ![황수곤(PM)](https://github.com/FRONTENDBOOTCAMP-13th/JS-11-nu11/blob/develop/public/assets/images/main_joongsu.svg) |
 |:---:|:---:|:---:|:---:|
 | **김용오** <br /> **피그마 관리** | **박상희** <br /> **테크 리드 , 디자인**  | **정원식** <br /> **기록 담당자**  | **황수곤** <br /> **프로젝트 리더** |
 |[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/Dragon-Five)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/2sign)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/jwe0516)|[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/sugonhwang)|
